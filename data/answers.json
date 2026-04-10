@@ -15,10 +15,8 @@
     "type": "single",
     "answer": "Đáp án A nội dung"
   } ,
-  {
   "5": {
     "type": "matching_select",
     "answers": [2, 3, 0, 1]
   }
-}
 }
