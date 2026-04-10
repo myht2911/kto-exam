@@ -1,0 +1,24 @@
+{
+  "1": {
+    "type": "drag",
+    "answers": ["Không có kính", "Nhìn đất", "Nhìn thấy gió", "Nhìn thấy con đường", "buồng lái"]
+  },
+  "2": {
+    "type": "multiple",
+    "answers": ["Đoàn kết tốt, kỷ luật tốt", "Giữ gìn vệ sinh thật tốt", "Học tập tốt, lao động tốt", "Khiêm tốn, thật thà, dũng cảm", "Yêu Tổ quốc, yêu đồng bào"]
+  },
+  "3": {
+    "type": "fill",
+    "answers": ["biển lúa", "dập dờn", "Trường sơn"]
+  },
+  "4": {
+    "type": "single",
+    "answer": "Đáp án A nội dung"
+  } ,
+  {
+  "5": {
+    "type": "matching_select",
+    "answers": [2, 3, 0, 1]
+  }
+}
+}
